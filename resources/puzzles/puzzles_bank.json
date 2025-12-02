@@ -1,0 +1,140 @@
+{
+  "puzzles": [
+    {
+      "id": 1,
+      "name": "Enigma Matemático",
+      "description": "Um problema matemático simples",
+      "question": "Quanto é 2 + 2?",
+      "solution": "4",
+      "rewardPoints": 10,
+      "hint": "É um número par"
+    },
+    {
+      "id": 2,
+      "name": "Enigma das Cores",
+      "description": "Um enigma sobre cores primárias",
+      "question": "Quais são as três cores primárias?",
+      "solution": "vermelho azul amarelo",
+      "rewardPoints": 20,
+      "hint": "Pense nas cores básicas"
+    },
+    {
+      "id": 3,
+      "name": "Enigma do Tempo",
+      "description": "Um enigma sobre unidades de tempo",
+      "question": "Quantos segundos tem uma hora?",
+      "solution": "3600",
+      "rewardPoints": 30,
+      "hint": "60 minutos x 60 segundos"
+    },
+    {
+      "id": 4,
+      "name": "Enigma Geográfico",
+      "description": "Um enigma sobre geografia",
+      "question": "Qual é a capital de Portugal?",
+      "solution": "Lisboa",
+      "rewardPoints": 25,
+      "hint": "Começa com L"
+    },
+    {
+      "id": 5,
+      "name": "Enigma Lógico",
+      "description": "Um problema de lógica",
+      "question": "Se todos os gatos são animais e Fluffy é um gato, então Fluffy é um...?",
+      "solution": "animal",
+      "rewardPoints": 15,
+      "hint": "Pense na lógica"
+    },
+    {
+      "id": 6,
+      "name": "Enigma Histórico",
+      "description": "Um enigma sobre história",
+      "question": "Em que ano começou a Primeira Guerra Mundial?",
+      "solution": "1914",
+      "rewardPoints": 40,
+      "hint": "Século XX"
+    },
+    {
+      "id": 7,
+      "name": "Enigma Literário",
+      "description": "Um enigma sobre literatura",
+      "question": "Quem escreveu 'Dom Quixote'?",
+      "solution": "Cervantes",
+      "rewardPoints": 35,
+      "hint": "Autor espanhol"
+    },
+    {
+      "id": 8,
+      "name": "Enigma Científico",
+      "description": "Um enigma sobre ciência",
+      "question": "Qual é o símbolo químico da água?",
+      "solution": "H2O",
+      "rewardPoints": 20,
+      "hint": "Dois átomos de hidrogênio e um de oxigênio"
+    },
+    {
+      "id": 9,
+      "name": "Enigma Musical",
+      "description": "Um enigma sobre música",
+      "question": "Quantas teclas tem um piano padrão?",
+      "solution": "88",
+      "rewardPoints": 30,
+      "hint": "Entre 80 e 90"
+    },
+    {
+      "id": 10,
+      "name": "Enigma do Labirinto",
+      "description": "Um enigma sobre labirintos",
+      "question": "Em um labirinto, o que é um caminho sem saída?",
+      "solution": "beco sem saída",
+      "rewardPoints": 25,
+      "hint": "Duas palavras, começa com B"
+    },
+    {
+      "id": 11,
+      "name": "Enigma de Palavras",
+      "description": "Um enigma sobre palavras",
+      "question": "Qual palavra tem todas as vogais em ordem?",
+      "solution": "aeronautico",
+      "rewardPoints": 45,
+      "hint": "Relacionado a aviação"
+    },
+    {
+      "id": 12,
+      "name": "Enigma Numérico",
+      "description": "Um enigma sobre números",
+      "question": "Qual é o número primo mais próximo de 20?",
+      "solution": "19",
+      "rewardPoints": 35,
+      "hint": "Menor que 20"
+    },
+    {
+      "id": 13,
+      "name": "Enigma de Animais",
+      "description": "Um enigma sobre animais",
+      "question": "Qual é o maior mamífero do mundo?",
+      "solution": "baleia azul",
+      "rewardPoints": 30,
+      "hint": "Vive no oceano"
+    },
+    {
+      "id": 14,
+      "name": "Enigma Espacial",
+      "description": "Um enigma sobre espaço",
+      "question": "Quantos planetas tem o sistema solar?",
+      "solution": "8",
+      "rewardPoints": 25,
+      "hint": "Plutão não é mais considerado planeta"
+    },
+    {
+      "id": 15,
+      "name": "Enigma Final",
+      "description": "O enigma mais difícil",
+      "question": "O que é que quanto mais se tira, maior fica?",
+      "solution": "buraco",
+      "rewardPoints": 50,
+      "hint": "Pense em algo físico"
+    }
+  ]
+}
+

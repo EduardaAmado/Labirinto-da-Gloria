@@ -1,0 +1,146 @@
+{
+  "name": "Labirinto Inicial",
+  "description": "Um labirinto simples para iniciantes com 5 salas conectadas",
+  "entrance": 1,
+  "exit": 5,
+  "center": 3,
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Sala de Entrada",
+      "description": "Você está na entrada do labirinto. Há três portas à sua frente.",
+      "type": "ENTRY",
+      "locked": false
+    },
+    {
+      "id": 2,
+      "name": "Sala do Norte",
+      "description": "Uma sala fria e escura. Você sente uma brisa gelada.",
+      "type": "NORMAL",
+      "locked": false
+    },
+    {
+      "id": 3,
+      "name": "Sala Central",
+      "description": "O coração do labirinto. Há uma alavanca no centro da sala.",
+      "type": "CENTER",
+      "locked": false,
+      "lever": {
+        "id": 1,
+        "name": "Alavanca Principal",
+        "description": "Uma alavanca antiga e enferrujada",
+        "activated": false,
+        "activationEffect": "Abre todas as portas trancadas",
+        "deactivationEffect": "Fecha todas as portas",
+        "requiredItemId": -1
+      }
+    },
+    {
+      "id": 4,
+      "name": "Sala do Enigma",
+      "description": "Esta sala contém um enigma que deve ser resolvido para prosseguir.",
+      "type": "PUZZLE",
+      "locked": false,
+      "puzzle": {
+        "id": 1,
+        "name": "Enigma do Labirinto",
+        "description": "Um enigma antigo gravado na parede",
+        "question": "O que tem chaves mas não abre portas?",
+        "solution": "piano",
+        "rewardPoints": 50,
+        "hint": "Pense em instrumentos musicais"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Sala de Saída",
+      "description": "A saída do labirinto! Você conseguiu!",
+      "type": "NORMAL",
+      "locked": false
+    }
+  ],
+  "corridors": [
+    {
+      "id": 1,
+      "from": 1,
+      "to": 2,
+      "direction": "norte",
+      "bidirectional": true,
+      "weight": 1,
+      "events": [
+        {
+          "id": 1,
+          "type": "EXTRA_TURN",
+          "name": "Vento Favorável",
+          "description": "Um vento forte te empurra para frente",
+          "maxTriggers": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "from": 1,
+      "to": 3,
+      "direction": "este",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 3,
+      "from": 1,
+      "to": 4,
+      "direction": "sul",
+      "bidirectional": true,
+      "weight": 1,
+      "events": [
+        {
+          "id": 2,
+          "type": "SKIP_TURNS",
+          "name": "Armadilha",
+          "description": "Você caiu em uma armadilha e perde um turno",
+          "maxTriggers": -1,
+          "parameters": {
+            "turns": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "from": 2,
+      "to": 3,
+      "direction": "este",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 5,
+      "from": 3,
+      "to": 4,
+      "direction": "sul",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 6,
+      "from": 4,
+      "to": 5,
+      "direction": "oeste",
+      "bidirectional": true,
+      "weight": 1,
+      "events": [
+        {
+          "id": 3,
+          "type": "BONUS_POINTS",
+          "name": "Recompensa",
+          "description": "Você encontrou uma recompensa escondida",
+          "maxTriggers": 1,
+          "parameters": {
+            "points": 25
+          }
+        }
+      ]
+    }
+  ]
+}
+

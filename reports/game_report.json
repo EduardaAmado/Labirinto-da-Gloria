@@ -1,0 +1,166 @@
+{
+  "gameInfo": {
+    "startTime": 1764329769874,
+    "endTime": 1764329811713,
+    "totalTime": 41839,
+    "totalTimeSeconds": 41,
+    "totalTurns": 1,
+    "winner": "j",
+    "labyrinthName": "Labirinto Inicial"
+  },
+  "statistics": {
+    "totalTurns": 1,
+    "eventsByType": {
+
+    },
+    "totalEvents": 0
+  },
+  "players": [
+    {
+      "name": "t",
+      "score": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "finalPosition": {
+        "roomId": 1,
+        "roomName": "Sala de Entrada"
+      },
+      "completePath": [
+        {
+          "roomId": 1,
+          "roomName": "Sala de Entrada",
+          "step": 1
+        }
+      ],
+      "eventsActivated": [
+      ],
+      "puzzlesFaced": [
+      ],
+      "puzzleStatistics": {
+        "totalAttempts": 0,
+        "correctAnswers": 0,
+        "wrongAnswers": 0,
+        "accuracyPercentage": 0,00
+      },
+      "turns": {
+        "turnsBlocked": 0,
+        "extraTurns": 0,
+        "totalTurnsBlocked": 0,
+        "totalExtraTurns": 0
+      },
+      "gameHistory": [
+      ]
+    },
+    {
+      "name": "c",
+      "score": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "finalPosition": {
+        "roomId": 1,
+        "roomName": "Sala de Entrada"
+      },
+      "completePath": [
+        {
+          "roomId": 1,
+          "roomName": "Sala de Entrada",
+          "step": 1
+        }
+      ],
+      "eventsActivated": [
+      ],
+      "puzzlesFaced": [
+      ],
+      "puzzleStatistics": {
+        "totalAttempts": 0,
+        "correctAnswers": 0,
+        "wrongAnswers": 0,
+        "accuracyPercentage": 0,00
+      },
+      "turns": {
+        "turnsBlocked": 0,
+        "extraTurns": 0,
+        "totalTurnsBlocked": 0,
+        "totalExtraTurns": 0
+      },
+      "gameHistory": [
+      ]
+    },
+    {
+      "name": "j",
+      "score": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "finalPosition": {
+        "roomId": 3,
+        "roomName": "Sala Central"
+      },
+      "completePath": [
+        {
+          "roomId": 1,
+          "roomName": "Sala de Entrada",
+          "step": 1
+        },
+        {
+          "roomId": 3,
+          "roomName": "Sala Central",
+          "step": 2
+        }
+      ],
+      "eventsActivated": [
+      ],
+      "puzzlesFaced": [
+      ],
+      "puzzleStatistics": {
+        "totalAttempts": 0,
+        "correctAnswers": 0,
+        "wrongAnswers": 0,
+        "accuracyPercentage": 0,00
+      },
+      "turns": {
+        "turnsBlocked": 0,
+        "extraTurns": 0,
+        "totalTurnsBlocked": 0,
+        "totalExtraTurns": 0
+      },
+      "gameHistory": [
+        "Moveu-se para Sala Central (ID: 3)"
+      ]
+    },
+    {
+      "name": "h",
+      "score": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "finalPosition": {
+        "roomId": 1,
+        "roomName": "Sala de Entrada"
+      },
+      "completePath": [
+        {
+          "roomId": 1,
+          "roomName": "Sala de Entrada",
+          "step": 1
+        }
+      ],
+      "eventsActivated": [
+      ],
+      "puzzlesFaced": [
+      ],
+      "puzzleStatistics": {
+        "totalAttempts": 0,
+        "correctAnswers": 0,
+        "wrongAnswers": 0,
+        "accuracyPercentage": 0,00
+      },
+      "turns": {
+        "turnsBlocked": 0,
+        "extraTurns": 0,
+        "totalTurnsBlocked": 0,
+        "totalExtraTurns": 0
+      },
+      "gameHistory": [
+      ]
+    }
+  ]
+}

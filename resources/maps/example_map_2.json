@@ -1,0 +1,245 @@
+{
+  "name": "Labirinto Avançado",
+  "description": "Um labirinto complexo com múltiplas salas, puzzles e eventos",
+  "entrance": 1,
+  "exit": 10,
+  "center": 6,
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Portal de Entrada",
+      "description": "Um portal mágico que te transporta para o labirinto",
+      "type": "ENTRY",
+      "locked": false
+    },
+    {
+      "id": 2,
+      "name": "Sala dos Espelhos",
+      "description": "Salas com espelhos que refletem imagens distorcidas",
+      "type": "NORMAL",
+      "locked": false
+    },
+    {
+      "id": 3,
+      "name": "Sala do Tesouro",
+      "description": "Uma sala cheia de tesouros, mas protegida por um enigma",
+      "type": "PUZZLE",
+      "locked": false,
+      "puzzle": {
+        "id": 2,
+        "name": "Enigma do Tesouro",
+        "description": "Um cofre com uma combinação numérica",
+        "question": "Qual é a soma de 15 + 27?",
+        "solution": "42",
+        "rewardPoints": 100,
+        "hint": "Some os números"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Sala das Alavancas",
+      "description": "Múltiplas alavancas controlam diferentes mecanismos",
+      "type": "LEVER",
+      "locked": false,
+      "lever": {
+        "id": 2,
+        "name": "Alavanca do Mecanismo",
+        "description": "Controla a abertura de portas secretas",
+        "activated": false,
+        "activationEffect": "Abre a porta para a sala 7",
+        "deactivationEffect": "Fecha a porta para a sala 7",
+        "requiredItemId": 1
+      }
+    },
+    {
+      "id": 5,
+      "name": "Sala Escura",
+      "description": "Uma sala completamente escura. Você precisa de uma fonte de luz",
+      "type": "NORMAL",
+      "locked": true,
+      "lockKey": "lanterna"
+    },
+    {
+      "id": 6,
+      "name": "Sala Central",
+      "description": "O centro do labirinto. Todas as rotas convergem aqui",
+      "type": "CENTER",
+      "locked": false
+    },
+    {
+      "id": 7,
+      "name": "Sala Secreta",
+      "description": "Uma sala secreta acessível apenas através da alavanca",
+      "type": "NORMAL",
+      "locked": false
+    },
+    {
+      "id": 8,
+      "name": "Sala do Labirinto",
+      "description": "Um mini-labirinto dentro do labirinto principal",
+      "type": "PUZZLE",
+      "locked": false,
+      "puzzle": {
+        "id": 3,
+        "name": "Enigma do Labirinto",
+        "description": "Você precisa encontrar o caminho correto",
+        "question": "Em um labirinto, quantas saídas tem uma sala normal?",
+        "solution": "4",
+        "rewardPoints": 75,
+        "hint": "Pense nas direções cardeais"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Sala Final",
+      "description": "A última sala antes da saída",
+      "type": "NORMAL",
+      "locked": false
+    },
+    {
+      "id": 10,
+      "name": "Portal de Saída",
+      "description": "A saída do labirinto! Parabéns por completar o desafio!",
+      "type": "NORMAL",
+      "locked": false
+    }
+  ],
+  "corridors": [
+    {
+      "id": 1,
+      "from": 1,
+      "to": 2,
+      "direction": "norte",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 2,
+      "from": 1,
+      "to": 6,
+      "direction": "este",
+      "bidirectional": true,
+      "weight": 2,
+      "events": [
+        {
+          "id": 4,
+          "type": "TELEPORT",
+          "name": "Portal Mágico",
+          "description": "Você é teleportado para uma sala aleatória",
+          "maxTriggers": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "from": 2,
+      "to": 3,
+      "direction": "este",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 4,
+      "from": 2,
+      "to": 4,
+      "direction": "sul",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 5,
+      "from": 3,
+      "to": 6,
+      "direction": "sul",
+      "bidirectional": true,
+      "weight": 1,
+      "events": [
+        {
+          "id": 5,
+          "type": "BONUS_POINTS",
+          "name": "Tesouro Encontrado",
+          "description": "Você encontrou um tesouro escondido",
+          "maxTriggers": 1,
+          "parameters": {
+            "points": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "from": 4,
+      "to": 5,
+      "direction": "oeste",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 7,
+      "from": 4,
+      "to": 7,
+      "direction": "este",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 8,
+      "from": 5,
+      "to": 6,
+      "direction": "este",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 9,
+      "from": 6,
+      "to": 8,
+      "direction": "sul",
+      "bidirectional": true,
+      "weight": 1,
+      "events": [
+        {
+          "id": 6,
+          "type": "RETREAT",
+          "name": "Armadilha de Recuo",
+          "description": "Você é forçado a recuar",
+          "maxTriggers": 2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "from": 7,
+      "to": 8,
+      "direction": "sul",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 11,
+      "from": 8,
+      "to": 9,
+      "direction": "oeste",
+      "bidirectional": true,
+      "weight": 1
+    },
+    {
+      "id": 12,
+      "from": 9,
+      "to": 10,
+      "direction": "norte",
+      "bidirectional": true,
+      "weight": 1,
+      "events": [
+        {
+          "id": 7,
+          "type": "EXTRA_TURN",
+          "name": "Último Esforço",
+          "description": "Você recebe um turno extra para alcançar a saída",
+          "maxTriggers": 1
+        }
+      ]
+    }
+  ]
+}
+
